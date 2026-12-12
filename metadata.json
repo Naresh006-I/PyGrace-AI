@@ -1,0 +1,6 @@
+{
+  "name": "PyGrade Studio",
+  "description": "Week 1 Python Student Grade Analyzer platform with live Python 3.11 execution, academic performance reports, VS Code and Google Colab exports, and GitHub/LinkedIn project submission.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
